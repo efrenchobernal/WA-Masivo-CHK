@@ -1,3 +1,2 @@
-2026/06/25-23:38:49.082 626c Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Site Characteristics Database/MANIFEST-000001
-2026/06/25-23:38:49.097 626c Recovering log #3
-2026/06/25-23:38:49.097 626c Reusing old log C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Site Characteristics Database/000003.log 
+2026/06/26-23:44:51.598 3620 Creating DB C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Site Characteristics Database since it was missing.
+2026/06/26-23:44:51.618 3620 Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Site Characteristics Database/MANIFEST-000001

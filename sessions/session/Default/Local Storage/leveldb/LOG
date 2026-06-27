@@ -1,6 +1,2 @@
-2026/06/25-23:38:49.565 5b94 Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Local Storage\leveldb/MANIFEST-000001
-2026/06/25-23:38:49.590 5b94 Recovering log #3
-2026/06/25-23:38:49.594 5b94 Reusing old log C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Local Storage\leveldb/000003.log 
-2026/06/25-23:39:49.611 4d5c Level-0 table #5: started
-2026/06/25-23:39:49.658 4d5c Level-0 table #5: 19660 bytes OK
-2026/06/25-23:39:49.661 4d5c Delete type=0 #3
+2026/06/26-23:44:51.775 2854 Creating DB C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Local Storage\leveldb since it was missing.
+2026/06/26-23:44:51.821 2854 Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Local Storage\leveldb/MANIFEST-000001

@@ -1,3 +1,5 @@
+let pausado = false;
+let detenido = false;
 let contactos = [];
 
 const excelFile = document.getElementById("excelFile");
@@ -51,55 +53,96 @@ function leerExcel(e) {
 btnEnviar.addEventListener("click", async () => {
 
     if (contactos.length === 0) {
-
         alert("No hay contactos.");
-
         return;
-
     }
 
     const mensaje = document.querySelector("textarea").value;
 
     if (mensaje.trim() === "") {
-
         alert("Escribe un mensaje.");
-
         return;
+    }
+
+    const estado = document.getElementById("estadoTexto");
+    const contador = document.getElementById("contador");
+    const barra = document.getElementById("barra");
+
+    barra.max = contactos.length;
+
+   for (let i = 0; i < contactos.length; i++) {
+
+    if(detenido){
+
+        estado.innerHTML="⛔ Detenido";
+
+        break;
 
     }
 
-    const telefono = contactos[0];
+    while(pausado){
 
-    const respuesta = await fetch("/api/enviar", {
+        estado.innerHTML="⏸ Pausado";
 
-        method: "POST",
-
-        headers: {
-
-            "Content-Type": "application/json"
-
-        },
-
-        body: JSON.stringify({
-
-            telefono,
-
-            mensaje
-
-        })
-
-    });
-
-    const resultado = await respuesta.json();
-
-    if (resultado.ok) {
-
-        alert("Mensaje enviado correctamente.");
-
-    } else {
-
-        alert(resultado.error);
+        await new Promise(r=>setTimeout(r,500));
 
     }
+
+    estado.innerHTML="📤 Enviando...";
+
+        contador.innerHTML = (i + 1) + " / " + contactos.length;
+
+        barra.value = i + 1;
+
+        try {
+
+            await fetch("/api/enviar", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+
+                    telefono: contactos[i],
+                    mensaje
+
+                })
+
+            });
+
+        } catch (e) {
+
+            console.log(e);
+
+        }
+
+        const espera =
+            Math.floor(Math.random() * (15000 - 8000 + 1)) + 8000;
+
+        await new Promise(r => setTimeout(r, espera));
+
+    }
+
+    estado.innerHTML = "✅ Finalizado";
 
 });
+document.getElementById("btnPausar").onclick=()=>{
+
+    pausado=true;
+
+}
+
+document.getElementById("btnContinuar").onclick=()=>{
+
+    pausado=false;
+
+}
+
+document.getElementById("btnDetener").onclick=()=>{
+
+    detenido=true;
+
+}

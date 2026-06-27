@@ -1,3 +1,2 @@
-2026/06/25-23:38:49.040 6568 Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Sync Data\LevelDB/MANIFEST-000001
-2026/06/25-23:38:49.061 6568 Recovering log #3
-2026/06/25-23:38:49.062 6568 Reusing old log C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Sync Data\LevelDB/000003.log 
+2026/06/26-23:44:51.592 307c Creating DB C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Sync Data\LevelDB since it was missing.
+2026/06/26-23:44:51.622 307c Reusing MANIFEST C:\Users\Familia\Desktop\WA-Masivo-CHK\sessions\session\Default\Sync Data\LevelDB/MANIFEST-000001
